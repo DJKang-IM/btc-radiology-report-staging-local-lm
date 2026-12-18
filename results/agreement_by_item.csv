@@ -1,0 +1,22 @@
+group,item,dev_agree,dev_n,dev_pct,test_agree,test_n,test_pct
+Lymph nodes and metastasis,regional_ln,326,349,93.4,96,100,96.0
+Lymph nodes and metastasis,distant_metastasis,329,349,94.3,91,100,91.0
+Arteries,celiac_a,284,287,99.0,79,80,98.8
+Arteries,common_hepatic_a,346,349,99.1,99,100,99.0
+Arteries,proper_hepatic_a,186,188,98.9,59,60,98.3
+Arteries,rt_hepatic_a,118,122,96.7,38,40,95.0
+Arteries,lt_hepatic_a,120,122,98.4,39,40,97.5
+Arteries,sma,285,287,99.3,80,80,100.0
+Veins,main_portal_v,340,349,97.4,95,100,95.0
+Veins,rt_portal_v,120,122,98.4,39,40,97.5
+Veins,lt_portal_v,120,122,98.4,38,40,95.0
+Veins,smv,161,161,100.0,40,40,100.0
+Perihilar,bismuth,61,62,98.4,19,20,95.0
+Perihilar,rt_2nd_confluence,61,62,98.4,18,20,90.0
+Perihilar,lt_2nd_confluence,60,62,96.8,19,20,95.0
+Intrahepatic,tumor_number,57,60,95.0,19,20,95.0
+Intrahepatic,bilobar,55,60,91.7,15,20,75.0
+Gallbladder,liver_invasion,63,66,95.5,20,20,100.0
+Gallbladder,adjacent_organs,125,126,99.2,39,40,97.5
+Gallbladder,serosa_perforation,123,126,97.6,38,40,95.0
+All,all items,3340,3431,97.3,980,1020,96.1
